@@ -95,7 +95,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git tag -a "$VERSION" -m "Release $VERSION"
+          git tag -a "$VERSION" -m "Release Spacelab Container $VERSION"
           git push origin "$VERSION"
         env:
           VERSION: ${{ inputs.version }}
@@ -107,5 +107,5 @@ jobs:
         run: |
           gh release create "$VERSION" \
             --verify-tag \
-            --title "Spacelab $VERSION" \
+            --title "Spacelab Container $VERSION" \
             --generate-notes
