@@ -43,7 +43,7 @@ Contributions are more than welcome while following the [Contributing Guidelines
 
 - [`binwalk`](https://github.com/refirmlabs/binwalk) - Version `3.1.0` <!-- renovate: datasource=github-tags depName=ReFirmLabs/binwalk -->
 - [`YARA`](https://virustotal.github.io/yara/) - Version `4.5.5-1` <!-- renovate: datasource=deb depName=yara -->
-- [`YARA-X`](https://github.com/VirusTotal/yara-x) - Version `1.24.0` <!-- renovate: datasource=github-tags depName=VirusTotal/yara-x -->
+- [`YARA-X`](https://github.com/VirusTotal/yara-x) - Version `1.25.0` <!-- renovate: datasource=github-tags depName=VirusTotal/yara-x -->
 
 ### Log Analysis & Incident Response
 
