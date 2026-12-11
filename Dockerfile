@@ -25,7 +25,7 @@ ARG FOREMOST_VERSION="1.5.7-11build1"
 # Hayabusa
 # https://github.com/Yamato-Security/hayabusa
 # renovate: datasource=github-tags depName=Yamato-Security/hayabusa
-ARG HAYABUSA_VERSION="4.5.0"
+ARG HAYABUSA_VERSION="4.5.1"
 
 # Plaso
 # https://packages.ubuntu.com/resolute/plaso
